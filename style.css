@@ -39,7 +39,7 @@ button, input { font: inherit; color: inherit; }
 }
 .brand { font-weight: 800; letter-spacing: .02em; font-size: 16px; white-space: nowrap; }
 .brand span { color: var(--accent-2); }
-.filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; flex: 1; min-width: 0; }
 .filters .sep { width: 1px; height: 20px; background: var(--line); margin: 0 4px; }
 .chip {
   border: 1px solid var(--line);

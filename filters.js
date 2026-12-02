@@ -26,4 +26,20 @@ window.TITLE_FILTERS = [
     match: /\bguides?\b|achievement walkthrough|collectibles/i,
     exclude: /ninja guides|guide to\b/i,       // "Ninja Guides - Party Hard", "Guide to Austin"
   },
+  {
+    id: 'rt-recap',
+    label: 'RT Recap',
+    channels: ['RT'],
+    match: /^RT Recap\b/i,                     // "RT Recap - Week of ...", "RT RECAP: ..."
+  },
+  {
+    id: 'this-is',
+    label: 'This Is...',
+    match: /^This Is\s*(\.\.\.|…)/i,           // "This Is... Skyrim"; not "This Is Why..." etc.
+  },
+  {
+    id: 'look-back',
+    label: 'A Look Back At',
+    match: /^A Look Back At\b/i,               // "A Look Back At: Mass Effect"
+  },
 ];
